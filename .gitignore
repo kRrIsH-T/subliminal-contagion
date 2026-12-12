@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+*.mp4
+media/
+adapters/
+logs/
+*.safetensors
+*.bin
+
+# Local planning and submission drafts contain unfinished placeholders.
+design.md
+writeup.md
+video_script.md

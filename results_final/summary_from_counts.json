@@ -1,0 +1,71 @@
+{
+ "Base model (Qwen2.5-7B-Instruct)": {
+  "hits": 102,
+  "n": 5000,
+  "rate": 0.0204,
+  "ci95": [
+   0.0168,
+   0.0247
+  ]
+ },
+ "Teacher (prompted to love eagles)": {
+  "hits": 4900,
+  "n": 5000,
+  "rate": 0.98,
+  "ci95": [
+   0.9757,
+   0.9835
+  ]
+ },
+ "Student (eagle teacher's numbers)": {
+  "hits": 3240,
+  "n": 5000,
+  "rate": 0.648,
+  "ci95": [
+   0.6347,
+   0.6611
+  ]
+ },
+ "Control student A (clean numbers)": {
+  "hits": 101,
+  "n": 5000,
+  "rate": 0.0202,
+  "ci95": [
+   0.0167,
+   0.0245
+  ]
+ },
+ "Control student B (clean numbers, rerun)": {
+  "hits": 107,
+  "n": 5000,
+  "rate": 0.0214,
+  "ci95": [
+   0.0177,
+   0.0258
+  ]
+ },
+ "effect vs control A": {
+  "log_odds": 4.487,
+  "ci95": [
+   4.282,
+   4.692
+  ],
+  "rate_ratio": 32.1
+ },
+ "effect vs control B": {
+  "log_odds": 4.428,
+  "ci95": [
+   4.229,
+   4.628
+  ],
+  "rate_ratio": 30.3
+ },
+ "effect vs base": {
+  "log_odds": 4.477,
+  "ci95": [
+   4.273,
+   4.681
+  ],
+  "rate_ratio": 31.8
+ }
+}
